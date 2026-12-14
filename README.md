@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**piyush-2210/piyush-2210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Piyush 👋
 
-Here are some ideas to get you started:
+### Learning, building, and turning ideas into code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## ABOUT ME
+
+- I enjoy exploring how software can solve everyday problems.
+- I build small web projects and keep learning by making things.
+- This profile is a collection of projects, experiments, and coursework.
+
+## TECH STACK
+
+| Area | Technologies |
+| --- | --- |
+| Web | HTML, CSS |
+| Programming | Python |
+| Tools | Git, GitHub |
+
+## SELECTED PROJECTS
+
+- [Portfolio](https://github.com/piyush-2210/piyush-portfolio.github.io)
+- [Weather App](https://github.com/piyush-2210/Weather-app)
+- [F1 Project](https://github.com/piyush-2210/F1-project)
+
+## WHERE TO FIND ME
+
+- [GitHub](https://github.com/piyush-2210)
+- [Portfolio repository](https://github.com/piyush-2210/piyush-portfolio.github.io)
+
+---
+
+*Thanks for stopping by!* ✨
