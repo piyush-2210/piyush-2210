@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="16%" align="center"><h1>🌻</h1></td>
+<td width="16%" align="center"><img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f33b.png" width="110" alt="Sunflower" /></td>
 <td>
 <p>hey, I'm Piyush — I enjoy turning ideas into projects and learning by building.</p>
 <p>From web projects to Python coursework, I'm always exploring, experimenting, and finding a better way to make things work.</p>
