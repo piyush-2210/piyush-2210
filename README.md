@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="16%" align="center"><img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f33b.png" width="110" alt="Sunflower" /></td>
+<td width="16%" align="center"><img src="./helmet.svg" width="110" alt="Red and gold armored tech helmet" /></td>
 <td>
 <p>hey, I'm Piyush — I enjoy turning ideas into projects and learning by building.</p>
 <p>From web projects to Python coursework, I'm always exploring, experimenting, and finding a better way to make things work.</p>
@@ -25,10 +25,11 @@
 <table>
 <tr>
 <td width="50%"><h3>Languages</h3><img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript" /></td>
-<td width="50%"><h3>Frontend</h3><img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" /></td>
+<td width="50%"><h3>Frontend</h3><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, and JavaScript" /></td>
 </tr>
 <tr>
-<td colspan="2"><h3>Tools &amp; Platforms</h3><img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, and Visual Studio Code" /></td>
+<td><h3>Tools &amp; Platforms</h3><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Git, GitHub, GitHub Actions, and Visual Studio Code" /></td>
+<td><h3>Data &amp; Docs</h3><img src="https://skillicons.dev/icons?i=json,md" alt="JSON and Markdown" /></td>
 </tr>
 </table>
 
