@@ -27,43 +27,36 @@
 <td width="50%">
 <h3>Languages</h3>
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,dart" alt="Java, Python, C, C++, JavaScript, and Dart" />
-<br/><sub>Java · Python · C · C++ · JavaScript · Dart</sub>
 </td>
 <td width="50%">
 <h3>Frontend</h3>
 <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" alt="HTML, CSS, JavaScript, Tailwind CSS, and Bootstrap" />
-<br/><sub>HTML · CSS · JavaScript · Tailwind CSS · Bootstrap</sub>
 </td>
 </tr>
 <tr>
 <td>
 <h3>Backend</h3>
-<img src="https://skillicons.dev/icons?i=flask,fastapi,laravel" alt="Flask, FastAPI, and Laravel" />
-<br/><sub>Flask · FastAPI · Laravel</sub>
+<img src="https://skillicons.dev/icons?i=flask,sqlite" alt="Flask and SQLite" />
 </td>
 <td>
 <h3>AI / ML</h3>
-<img src="https://skillicons.dev/icons?i=huggingface,gemini,opencv,tensorflow" alt="Hugging Face, Gemini, OpenCV, and TensorFlow" />
-<br/><sub>Hugging Face · Gemini · OpenCV · TensorFlow</sub>
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="48" alt="Hugging Face" /> <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="48" alt="Gemini" /> <img src="https://cdn.simpleicons.org/claude/D97757" height="48" alt="Claude" /> <img src="https://cdn.simpleicons.org/openai/FFFFFF" height="48" alt="ChatGPT" /> <img src="https://cdn.simpleicons.org/perplexity/1FB8CD" height="48" alt="Perplexity" /> <img src="https://skillicons.dev/icons?i=opencv,tensorflow" alt="OpenCV and TensorFlow" />
 </td>
 </tr>
 <tr>
 <td>
 <h3>Databases</h3>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase" alt="MySQL, PostgreSQL, SQLite, and Firebase" />
-<br/><sub>MySQL · PostgreSQL · SQLite · Firebase</sub>
 </td>
 <td>
 <h3>Mobile Development</h3>
 <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
-<br/><sub>Flutter</sub>
 </td>
 </tr>
 <tr>
 <td colspan="2">
 <h3>Tools &amp; Platforms</h3>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,androidstudio,figma,vercel,json,md" alt="Git, GitHub, GitHub Actions, Visual Studio Code, Android Studio, Figma, Vercel, JSON, and Markdown" />
-<br/><sub>Git · GitHub · GitHub Actions · Visual Studio Code · Android Studio · Figma · Vercel · JSON · Markdown</sub>
 </td>
 </tr>
 </table>
