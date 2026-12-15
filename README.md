@@ -10,10 +10,10 @@
 <tr>
 <td width="16%" align="center"><img src="./helmet.svg" width="110" alt="Red and gold armored tech helmet" /></td>
 <td>
-<p>hey, I'm Piyush — I enjoy turning ideas into projects and learning by building.</p>
+<p>hey, I'm Piyush - I enjoy turning ideas into projects and learning by building.</p>
 <p>From web projects to Python coursework, I'm always exploring, experimenting, and finding a better way to make things work.</p>
 <p>one idea, one experiment, one line of code at a time.</p>
-<p>thanks for stopping by — hope you find something worth a second look 💜</p>
+<p>thanks for stopping by - hope you find something worth a second look </p>
 </td>
 </tr>
 </table>
