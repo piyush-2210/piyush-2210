@@ -24,12 +24,47 @@
 
 <table>
 <tr>
-<td width="50%"><h3>Languages</h3><img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript" /></td>
-<td width="50%"><h3>Frontend</h3><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, and JavaScript" /></td>
+<td width="50%">
+<h3>Languages</h3>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,dart" alt="Java, Python, C, C++, JavaScript, and Dart" />
+<br/><sub>Java · Python · C · C++ · JavaScript · Dart</sub>
+</td>
+<td width="50%">
+<h3>Frontend</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" alt="HTML, CSS, JavaScript, Tailwind CSS, and Bootstrap" />
+<br/><sub>HTML · CSS · JavaScript · Tailwind CSS · Bootstrap</sub>
+</td>
 </tr>
 <tr>
-<td><h3>Tools &amp; Platforms</h3><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Git, GitHub, GitHub Actions, and Visual Studio Code" /></td>
-<td><h3>Data &amp; Docs</h3><img src="https://skillicons.dev/icons?i=json,md" alt="JSON and Markdown" /></td>
+<td>
+<h3>Backend</h3>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,laravel" alt="Flask, FastAPI, and Laravel" />
+<br/><sub>Flask · FastAPI · Laravel</sub>
+</td>
+<td>
+<h3>AI / ML</h3>
+<img src="https://skillicons.dev/icons?i=huggingface,gemini,opencv,tensorflow" alt="Hugging Face, Gemini, OpenCV, and TensorFlow" />
+<br/><sub>Hugging Face · Gemini · OpenCV · TensorFlow</sub>
+</td>
+</tr>
+<tr>
+<td>
+<h3>Databases</h3>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase" alt="MySQL, PostgreSQL, SQLite, and Firebase" />
+<br/><sub>MySQL · PostgreSQL · SQLite · Firebase</sub>
+</td>
+<td>
+<h3>Mobile Development</h3>
+<img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" />
+<br/><sub>Flutter</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<h3>Tools &amp; Platforms</h3>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,androidstudio,figma,vercel,json,md" alt="Git, GitHub, GitHub Actions, Visual Studio Code, Android Studio, Figma, Vercel, JSON, and Markdown" />
+<br/><sub>Git · GitHub · GitHub Actions · Visual Studio Code · Android Studio · Figma · Vercel · JSON · Markdown</sub>
+</td>
 </tr>
 </table>
 
