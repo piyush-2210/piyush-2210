@@ -67,6 +67,6 @@
 
 <div align="center">
 
-<a href="https://github.com/piyush-2210"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> &nbsp; <a href="https://github.com/piyush-2210/piyush-portfolio.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio repository" /></a>
+<a href="https://github.com/piyush-2210"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> &nbsp; <a href="https://github.com/piyush-2210/piyush-portfolio.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio repository" /></a> &nbsp; <a href="https://www.linkedin.com/in/piyush-panwar-oc/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
