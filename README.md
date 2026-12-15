@@ -36,7 +36,7 @@
 <tr>
 <td>
 <h3>Backend</h3>
-<img src="https://skillicons.dev/icons?i=flask,sqlite" alt="Flask and SQLite" />
+<img src="https://skillicons.dev/icons?i=flask,sqlite" alt="Flask and SQLite" /> <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" alt="Streamlit" /> <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" alt="Streamlit" />
 </td>
 <td>
 <h3>AI / ML</h3>
