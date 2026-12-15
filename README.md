@@ -40,7 +40,7 @@
 </td>
 <td>
 <h3>AI / ML</h3>
-<img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="48" alt="Hugging Face" /> <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="48" alt="Gemini" /> <img src="https://cdn.simpleicons.org/claude/D97757" height="48" alt="Claude" /> <img src="https://img.shields.io/badge/ChatGPT-111827?style=for-the-badge&amp;logo=openai&amp;logoColor=white" height="48" alt="ChatGPT logo" /> <img src="https://cdn.simpleicons.org/perplexity/1FB8CD" height="48" alt="Perplexity" /> <img src="https://skillicons.dev/icons?i=opencv,tensorflow" alt="OpenCV and TensorFlow" />
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="48" alt="Hugging Face" /> <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="48" alt="Gemini" /> <img src="https://cdn.simpleicons.org/claude/D97757" height="48" alt="Claude" /> <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" height="48" alt="ChatGPT logo" /> <img src="https://cdn.simpleicons.org/perplexity/1FB8CD" height="48" alt="Perplexity" /> <img src="https://skillicons.dev/icons?i=opencv,tensorflow" alt="OpenCV and TensorFlow" />
 </td>
 </tr>
 <tr>
